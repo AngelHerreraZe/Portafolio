@@ -53,6 +53,7 @@ a{
     max-width: 50%;
     align-self: center;
     margin-top: 2rem;
+    border-radius: 45% 50% 45% 50%;
 }
 
 .info{
@@ -130,8 +131,8 @@ a{
 .circle-right::before{
     position: absolute;
     content: "";
-    width: 3.2rem;
-    height: 3.2rem;
+    width: 3rem;
+    height: 3rem;
     border: 1px solid white;
     border-radius: 50%;
     bottom: 0.3rem;
@@ -328,8 +329,8 @@ a{
 .circle-left::before{
     position: absolute;
     content: "";
-    width: 3.2rem;
-    height: 3.2rem;
+    width: 3rem;
+    height: 3rem;
     border: 1px solid white;
     border-radius: 50%;
     bottom: 0.3rem;
